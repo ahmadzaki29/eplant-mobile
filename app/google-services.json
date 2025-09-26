@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "48700248874",
+    "firebase_url": "https://eplant-b256f-default-rtdb.firebaseio.com",
+    "project_id": "eplant-b256f",
+    "storage_bucket": "eplant-b256f.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:48700248874:android:e1c5893b7c902475880453",
+        "android_client_info": {
+          "package_name": "ac.id.unp.ft.elektronika.storedatarealtime"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCjzO3RGIupp5mg6ZHw9j-J1jsXk_ILzZk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:48700248874:android:52328adb46b0ecf7880453",
+        "android_client_info": {
+          "package_name": "com.uas.daftar"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCjzO3RGIupp5mg6ZHw9j-J1jsXk_ILzZk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

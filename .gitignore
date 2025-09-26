@@ -1,0 +1,22 @@
+# Android/Gradle
+.gradle/
+/local.properties
+/.idea/
+.DS_Store
+/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+
+# Module build outputs
+app/build/
+
+# Signing/keystores (jangan commit ke repo publik)
+*.jks
+*.keystore
+
+# Logs
+*.log
+
+# Firebase/Google (opsional: jika ingin commit google-services.json hapus baris berikut)
+#app/google-services.json
