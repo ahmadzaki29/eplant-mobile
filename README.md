@@ -1,12 +1,12 @@
 # EPlant – Mobile Ecommerce 
 
-Aplikasi Android untuk katalog dan pembelian produk seputar tanaman: tanaman hias, pot, dan pupuk. Dibangun dengan Android (Java), Material Components, Firebase (Auth & Realtime Database), Retrofit, dan Picasso.
+Aplikasi Android untuk katalog dan pembelian produk seputar tanaman: tanaman hias, pot, dan pupuk
 
 ## Fitur Utama
 - Kategori: Tanaman, Pot, Pupuk
-- Halaman detail produk (gambar, deskripsi)
+- Halaman detail produk 
 - Login menggunakan Firebase Auth
-- Integrasi Firebase Database (data/user)
+- Integrasi Firebase Database 
 - Memuat gambar produk via Picasso
   
 ## Cara Menjalankan
